@@ -1,0 +1,5 @@
+{
+  "name": "CryptoPulse Dashboard",
+  "description": "A real-time cryptocurrency dashboard tracking prices, trends, and market statistics.",
+  "requestFramePermissions": []
+}
